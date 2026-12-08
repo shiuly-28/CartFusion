@@ -17,3 +17,15 @@ node_modules
 # Environment variables & secrets (added by GitHub Guardian)
 
 # Environment variables & secrets (added by GitHub Guardian)
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+.vscode/
+.vscode
+*.orc
+init
+debug_api.json
